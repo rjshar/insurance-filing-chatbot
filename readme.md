@@ -58,3 +58,8 @@ rag_insurance_ai/
 
 MIT – feel free to use and adapt.
 
+
+
+## Status
+
+Early prototype exploring how to make public SERFF insurance rate filings searchable and easier for actuaries, regulators and the public to understand. Feedback and contributions are welcome.
